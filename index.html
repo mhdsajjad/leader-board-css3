@@ -1,118 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leader Board</title>
-    <!-- stylesheets -->
-    <link rel="stylesheet" href="./styles/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Podium — live scoreboard</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!---------- header start ---------->
-    <header>
-
-    </header>
-    <!---------- header end ---------->
-    <!---------- main start ---------->
-    <main>
-        <!---------- top-players and top-blogs section start ---------->
-        <section class=" container">
-        <!---------- top players start ---------->
-            <div class="top-players">
-                 <!-- <div class="section-title">
-                    <h2>Top Player</h2>
-                 </div>  -->
-                 <h2 class="section-title">Top Player</h2>  
-                <div class="players">
-                    <div class="player">
-                        <img src="images/players/player-1.png" alt="">
-                        <h3 class="player-name">John Smith</h3>
-                    </div>
-                    <div class="player">
-                        <img src="images/players/player-2.png" alt="">
-                        <h3 class="player-name">Pro Rasel</h3>
-                    </div>
-                    <div class="player">
-                        <img src="images/players/player-3.png" alt="">
-                        <h3 class="player-name">Abu Sufian</h3>
-                    </div>
-                    <div class="player">
-                        <img src="images/players/player-4.png" alt="">
-                        <h3 class="player-name">Shajedul Karim</h3>
-                    </div>
-                    <div class="player">
-                        <img src="images/players/player-5.png" alt="">
-                        <h3 class="player-name">Maruf Ahmed</h3>
-                    </div>
-                    <div class="player">
-                        <img src="images/players/player-6.png" alt="">
-                        <h3 class="player-name">Mujahid</h3>
-                    </div>
-                </div>
-            </div>
-        <!---------- top players end ---------->
-
-        <!---------- top horizontal line stare ---------->
-            <hr>
-        <!---------- top horizontal line end ---------->
-        <!---------- top blogs start ---------->
-            <div class="top-blogs">
-                <h2 class="section-title">Top Blog</h2>
-                <div class="blogs">
-                    <article class="blog">
-                        <div class="thumbnail">
-                            <img src="./images/blogs/blog-1.png" alt="" srcset="">
-                        </div> 
-                        <div class="blog-info">
-                            <h3 class="blog-title">13 of My Favorite UI/UX Goodies<h3>
-                              <p class="blog-author">By <a href="">Danny Sapio</a></p>                            
-                        </div>
-                    </article>
-                    <article class="blog">
-                        <div class="thumbnail">
-                            <img src="./images/blogs/blog-2.png" alt="" srcset="">
-                        </div> 
-                        <div class="blog-info">
-                            <h3 class="blog-title">13 of My Favorite UI/UX Goodies<h3>
-                              <p class="blog-author">By <a href="">Danny Sapio</a></p>                            
-                        </div>
-                    </article>
-                    <article class="blog">
-                        <div class="thumbnail">
-                            <img src="./images/blogs/blog-3.png" alt="" srcset="">
-                        </div> 
-                        <div class="blog-info">
-                            <h3 class="blog-title">13 of My Favorite UI/UX Goodies<h3>
-                              <p class="blog-author">By <a href="">Danny Sapio</a></p>                            
-                        </div>
-                    </article>
-                    <article class="blog">
-                        <div class="thumbnail">
-                            <img src="./images/blogs/blog-4.png" alt="" srcset="">
-                        </div> 
-                        <div class="blog-info">
-                            <h3 class="blog-title">13 of My Favorite UI/UX Goodies<h3>
-                              <p class="blog-author">By <a href="">Danny Sapio</a></p>                            
-                        </div>
-                    </article>    
-                </div>
-            </div>
-            <!---------- top blogs end ---------->
-    </section>
-    <!---------- top-players and top-blogs section end ---------->
-
-    <!---------- Lates Course section start ---------->
-    <!-- <section class="container">
-        <h2 class="section-title">Lates Course</h2> -->
-
-    </section>
-    <!---------- Lates Course start end---------->
-    </main>
-    <!---------- main end ---------->
-    <!---------- footer start ---------->
-
-    <!---------- footer end ---------->
-
+<h1>Podium</h1>
+<p class="sub">Give points and watch the teams climb.</p>
+<div id="top" aria-hidden="true"></div>
+<ol id="board"></ol>
+<div class="row"><button id="reset">Reset</button></div>
+<script src="rank.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
